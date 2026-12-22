@@ -21,6 +21,9 @@ No AI-generated audio. The veena follows the words: a pluck on every syllable, t
 | 1:56 | Veena, then violin |
 | 2:24 | Together |
 
+**Also in 3D, for headphones:** `omanathinkal_kidavo_duet_3d.mp3` is the same performance, heard from the middle of the group:
+the veena in front of you to the left, the violin in front to the right, the mridangam on your left and the tambura behind you.
+
 The tune and the violin's phrasing were learned from Shyamprasad's violin cover, and the veena's line and touch from a veena recording by Anagha Menon.
 None of their audio is used. Who plays when is an arrangement.
 
