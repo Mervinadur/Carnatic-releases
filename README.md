@@ -1,9 +1,26 @@
 # Carnatic music made with code
 
 Carnatic compositions played by a computer: veena, violin, mridangam and tambura, put together note by note in Python.
-No AI-generated audio.
+No AI-generated audio. The veena follows the words: a pluck on every syllable, then the string is pulled the way the raga asks.
 
 **[Download the songs](https://github.com/Mervinadur/Carnatic-releases/releases/latest)**
+
+## Endaro mahanubhavulu (veena and violin duet)
+
+- Composer: Tyagaraja (1767-1847)
+- Raga: Sri. Tala: Adi. Sruti: E
+- Length: 6:18. Instrumental, complete: pallavi, anupallavi and all ten charanams
+
+| Time | Lead |
+|---|---|
+| 0:04 | Pallavi: veena, violin, veena |
+| 1:02 | Anupallavi: violin |
+| 1:52 | Charanams 1 to 6: veena and violin in turn |
+| 3:47 | Charanams 7 and 8: line by line |
+| 4:59 | Charanam 9: line by line, then together |
+| 5:35 | Charanam 10: together |
+
+Both instruments return to "Endaro" after each charanam; who plays when is an arrangement, not part of the notation.
 
 ## Marivere gati (veena and violin duet)
 
@@ -18,9 +35,6 @@ No AI-generated audio.
 | 1:26 | Veena |
 | 2:13 | Taking turns, line by line |
 | 2:37 | Together |
-
-Version 1.1 has a new veena: it follows the words, with a clean pluck on every syllable.
-The first version is still in [release 1.0](https://github.com/Mervinadur/Carnatic-releases/releases/tag/v1.0).
 
 ## Krishna nee begane baro (veena and violin duet)
 
@@ -52,7 +66,8 @@ The musicians below recorded or shared the sounds. They did not perform these pi
 
 Changes made: strokes trimmed and tuned, tambura looped, veena notes re-pitched, violin rebuilt from measurements.
 
-Notation followed: shivkumar.org, [Marivere gati](http://www.shivkumar.org/music/mariveregati-anandabhairavi.pdf) (version of Peri Sriramamurthy)
-and [Krishna nee begane](http://www.shivkumar.org/music/krishnaneebegane.pdf).
+Notation followed: shivkumar.org, [Marivere gati](http://www.shivkumar.org/music/mariveregati-anandabhairavi.pdf) (version of Peri Sriramamurthy),
+[Krishna nee begane](http://www.shivkumar.org/music/krishnaneebegane.pdf)
+and [Endaro mahanubhavulu](http://www.shivkumar.org/music/endaromahanubhavulu-new.htm).
 
 **Non-commercial use only**, because of the mridangam recordings' licence. Please keep these credits if you share the music.
