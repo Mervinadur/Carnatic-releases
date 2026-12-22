@@ -3,7 +3,7 @@
 Carnatic compositions played by a computer: veena, violin, mridangam and tambura, put together note by note in Python.
 No AI-generated audio.
 
-**[Download the latest song](https://github.com/Mervinadur/Carnatic-releases/releases/latest)**
+**[Download the songs](https://github.com/Mervinadur/Carnatic-releases/releases/latest)**
 
 ## Marivere gati (veena and violin duet)
 
@@ -19,9 +19,29 @@ No AI-generated audio.
 | 2:13 | Taking turns, line by line |
 | 2:37 | Together |
 
+Version 1.1 has a new veena: it follows the words, with a clean pluck on every syllable.
+The first version is still in [release 1.0](https://github.com/Mervinadur/Carnatic-releases/releases/tag/v1.0).
+
+## Krishna nee begane baro (veena and violin duet)
+
+- Composer: Vyasatirtha (Vyasaraya)
+- Raga: Yamuna Kalyani. Tala: Misra Chapu. Sruti: E
+- Length: 3:40. Instrumental: pallavi, anupallavi and two charanams ("Udiyalli", "Taayige")
+
+| Time | Lead |
+|---|---|
+| 0:04 | Veena, violin answers |
+| 0:41 | Violin |
+| 1:30 | Veena, violin answers |
+| 1:43 | "Udiyalli": veena, then violin, then both |
+| 2:19 | "Taayige": veena, violin, veena |
+| 2:56 | Together |
+
+The answering phrases after "baro" are an addition, not part of the notation.
+
 ## Credits
 
-The musicians below recorded or shared the sounds. They did not perform this piece and have not endorsed it.
+The musicians below recorded or shared the sounds. They did not perform these pieces and have not endorsed them.
 
 | Sound | Source | Licence |
 |---|---|---|
@@ -32,6 +52,7 @@ The musicians below recorded or shared the sounds. They did not perform this pie
 
 Changes made: strokes trimmed and tuned, tambura looped, veena notes re-pitched, violin rebuilt from measurements.
 
-Notation followed: [shivkumar.org](http://www.shivkumar.org/music/mariveregati-anandabhairavi.pdf), version of Peri Sriramamurthy.
+Notation followed: shivkumar.org, [Marivere gati](http://www.shivkumar.org/music/mariveregati-anandabhairavi.pdf) (version of Peri Sriramamurthy)
+and [Krishna nee begane](http://www.shivkumar.org/music/krishnaneebegane.pdf).
 
 **Non-commercial use only**, because of the mridangam recordings' licence. Please keep these credits if you share the music.
