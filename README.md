@@ -5,6 +5,23 @@ No AI-generated audio. The veena follows the words: a pluck on every syllable, t
 
 **[Download the songs](https://github.com/Mervinadur/Carnatic-releases/releases/latest)**
 
+## Samajavaragamana (veena and violin duet)
+
+- Composer: Tyagaraja (1767-1847)
+- Raga: Hindolam. Tala: Adi. Sruti: E
+- Length: 3:22. Instrumental, complete: pallavi with its variations, anupallavi and charanam
+
+| Time | Lead |
+|---|---|
+| 0:04 | "Saamaja": violin and veena in turn |
+| 1:02 | Pallavi end: together |
+| 1:17 | Anupallavi: veena and violin in turn, then together |
+| 2:01 | "Saamaja": veena, then together |
+| 2:23 | Charanam: veena, then violin |
+| 2:53 | "Saamaja": together |
+
+Who plays when, and the lines used for each return to "Saamaja", are an arrangement, not part of the notation.
+
 ## Vatapi Ganapatim (veena and violin duet)
 
 - Composer: Muthuswami Dikshitar (1775-1835)
@@ -82,8 +99,9 @@ The musicians below recorded or shared the sounds. They did not perform these pi
 Changes made: strokes trimmed and tuned, tambura looped, veena notes re-pitched, violin rebuilt from measurements.
 
 Notation followed: shivkumar.org, [Marivere gati](http://www.shivkumar.org/music/mariveregati-anandabhairavi.pdf) (version of Peri Sriramamurthy),
-[Krishna nee begane](http://www.shivkumar.org/music/krishnaneebegane.pdf)
-[Endaro mahanubhavulu](http://www.shivkumar.org/music/endaromahanubhavulu-new.htm)
-and [Vatapi Ganapatim](http://www.shivkumar.org/music/vatapi.pdf) (version of T. Rukmini).
+[Krishna nee begane](http://www.shivkumar.org/music/krishnaneebegane.pdf),
+[Endaro mahanubhavulu](http://www.shivkumar.org/music/endaromahanubhavulu-new.htm),
+[Vatapi Ganapatim](http://www.shivkumar.org/music/vatapi.pdf) (version of T. Rukmini)
+and [Samajavaragamana](http://www.shivkumar.org/music/samajavaragamana.htm) (version of Peri Sriramamurthy).
 
 **Non-commercial use only**, because of the mridangam recordings' licence. Please keep these credits if you share the music.
