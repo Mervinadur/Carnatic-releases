@@ -71,6 +71,9 @@ Who plays when, and the lines used for each return to "Saamaja", are an arrangem
 | 4:59 | Charanam 9: line by line, then together |
 | 5:35 | Charanam 10: together |
 
+**Also in 3D, for headphones:** `endaro_mahanubhavulu_duet_3d.mp3` is the same performance, heard from the middle of the group:
+the veena in front of you, the violin on your right, the mridangam on your left and the tambura behind you.
+
 Both instruments return to "Endaro" after each charanam; who plays when is an arrangement, not part of the notation.
 
 ## Marivere gati (veena and violin duet)
@@ -114,6 +117,7 @@ The musicians below recorded or shared the sounds. They did not perform these pi
 | Tambura | [Indian Tanpura Audio & Features Dataset](https://zenodo.org/records/20627166), Krishna Rao Venkata Maddela | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Veena | Single notes from [Kiravani](https://commons.wikimedia.org/wiki/File:Kiravani-L_Ramakrishnan.ogg), L. Ramakrishnan | CC0 |
 | Violin | Measured from the [University of Iowa Musical Instrument Samples](https://theremin.music.uiowa.edu/MISviolin2012.html) | Free for any use |
+| 3D sound | [HRTF Measurements of a KEMAR Dummy-Head Microphone](https://sound.media.mit.edu/resources/KEMAR.html), Bill Gardner and Keith Martin, MIT Media Lab | No usage restrictions |
 
 Changes made: strokes trimmed and tuned, tambura looped, veena notes re-pitched, violin rebuilt from measurements.
 
