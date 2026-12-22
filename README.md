@@ -5,6 +5,25 @@ No AI-generated audio. The veena follows the words: a pluck on every syllable, t
 
 **[Download the songs](https://github.com/Mervinadur/Carnatic-releases/releases/latest)**
 
+## Omanathinkal kidavo (veena and violin duet)
+
+- Composer: Irayimman Thampi (1782-1856). A Malayalam lullaby
+- Raga: Neelambari. Tala: Misra Chapu. Sruti: C
+- Length: 2:59. Instrumental: couplets 1, 2, 3, 4 and 6, then the first again
+
+| Time | Lead |
+|---|---|
+| 0:04 | Violin |
+| 0:32 | Veena, with the mridangam |
+| 1:00 | Violin |
+| 1:14 | Veena |
+| 1:42 | Violin |
+| 1:56 | Veena, then violin |
+| 2:24 | Together |
+
+The tune and the violin's phrasing were learned from Shyamprasad's violin cover, and the veena's line and touch from a veena recording by Anagha Menon.
+None of their audio is used. Who plays when is an arrangement.
+
 ## Samajavaragamana (veena and violin duet)
 
 - Composer: Tyagaraja (1767-1847)
@@ -103,5 +122,8 @@ Notation followed: shivkumar.org, [Marivere gati](http://www.shivkumar.org/music
 [Endaro mahanubhavulu](http://www.shivkumar.org/music/endaromahanubhavulu-new.htm),
 [Vatapi Ganapatim](http://www.shivkumar.org/music/vatapi.pdf) (version of T. Rukmini)
 and [Samajavaragamana](http://www.shivkumar.org/music/samajavaragamana.htm) (version of Peri Sriramamurthy).
+
+Omanathinkal kidavo was written down by measuring the pitch in two recordings: Shyamprasad's violin cover ("With Love: Omanathinkal Kidavo, Malayalam Lullaby")
+and a veena recording by Anagha Menon. Neither player took part in this version or has endorsed it.
 
 **Non-commercial use only**, because of the mridangam recordings' licence. Please keep these credits if you share the music.
