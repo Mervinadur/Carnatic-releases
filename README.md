@@ -5,6 +5,21 @@ No AI-generated audio. The veena follows the words: a pluck on every syllable, t
 
 **[Download the songs](https://github.com/Mervinadur/Carnatic-releases/releases/latest)**
 
+## Vatapi Ganapatim (veena and violin duet)
+
+- Composer: Muthuswami Dikshitar (1775-1835)
+- Raga: Hamsadhwani. Tala: Adi. Sruti: E
+- Length: 3:29. Instrumental, complete: pallavi with its sangatis, anupallavi and charanam
+
+| Time | Lead |
+|---|---|
+| 0:04 | "Vaatapi": violin and veena in turn |
+| 1:02 | "Vaaranaasyam": veena, violin, then together |
+| 1:27 | Anupallavi: veena, violin, then together |
+| 1:53 | "Vaatapi": together |
+| 2:06 | Charanam: veena and violin in turn |
+| 2:57 | Charanam end and "Vaatapi": together |
+
 ## Endaro mahanubhavulu (veena and violin duet)
 
 - Composer: Tyagaraja (1767-1847)
@@ -68,6 +83,7 @@ Changes made: strokes trimmed and tuned, tambura looped, veena notes re-pitched,
 
 Notation followed: shivkumar.org, [Marivere gati](http://www.shivkumar.org/music/mariveregati-anandabhairavi.pdf) (version of Peri Sriramamurthy),
 [Krishna nee begane](http://www.shivkumar.org/music/krishnaneebegane.pdf)
-and [Endaro mahanubhavulu](http://www.shivkumar.org/music/endaromahanubhavulu-new.htm).
+[Endaro mahanubhavulu](http://www.shivkumar.org/music/endaromahanubhavulu-new.htm)
+and [Vatapi Ganapatim](http://www.shivkumar.org/music/vatapi.pdf) (version of T. Rukmini).
 
 **Non-commercial use only**, because of the mridangam recordings' licence. Please keep these credits if you share the music.
